@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ziqi Yin</title>
+  <meta name="author" content="Ziqi Yin">
+  <meta name="description" content="Ziqi Yin’s academic homepage. Research on LLM inference, vector search, and graph algorithms.">
+  <link rel="canonical" href="https://heisenberg-yin.github.io/">
+  <style>
+    body {
+      max-width: 758px;
+      margin: 0 auto;
+      padding: 43px 21px 65px;
+      background: white;
+      color: black;
+      font: 14px/1.24 Lato, Verdana, Helvetica, sans-serif;
+    }
+    a {color: #1772d0; text-decoration: none}
+    a:hover, a:focus-visible {color: #c56900; text-decoration: underline}
+    .me, .school, .email {color: #c56900}
+    header {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 200px;
+      column-gap: 40px;
+      align-items: center;
+    }
+    .details {text-align: center}
+    h1 {
+      font: 400 34px/1.18 "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+           "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+      margin: 0;
+    }
+    .email {font: 14px/1.24 monospace; margin: 13px 0}
+    .links {margin: 0}
+    .links span {font-size: 13px; margin: 0 5px}
+    .bio {grid-column: 1; margin: 45px 0 0}
+    .portrait {grid-column: 2; grid-row: 1 / 3; border-radius: 50%; display: block; width: 100%; height: auto}
+    section {margin-top: 53px}
+    h2 {font: inherit; font-size: 22px; line-height: 1.25; margin: 0 0 13px}
+    ol, ul {margin: 0; padding-left: 40px}
+    li {margin: 0 0 14px; scroll-margin-top: 22px}
+    li:last-child {margin-bottom: 0}
+    ol li a {white-space: nowrap}
+    .date {float: right; margin-left: 14px}
+    li p {overflow-wrap: anywhere; margin: 13px 0 0}
+    @media (max-width: 700px) {
+      body {padding: 30px 5% 50px; line-height: 1.45}
+      header {column-gap: 20px; grid-template-columns: 1fr 23%}
+      .bio {grid-column: 1 / -1; margin-top: 27px}
+      .portrait {grid-row: 1}
+      section {margin-top: 36px}
+      ol,ul {padding-left: 26px}
+      li {margin-bottom: 17px}
+      h1 {font-size: 30px}
+      .email {margin: 10px 0; font-size: 13px}
+      .links span {margin: 0 2px}
+    }
+    @media (max-width: 460px) {
+      header {display: flex; flex-direction: column}
+      .portrait {order: -1; width: 116px; margin-bottom: 15px}
+      .bio {margin-top: 24px}
+      .date {float: none; margin-left: 4px}
+      .date::before {content: "· "}
+    }
+    @media print {
+      body {max-width: none; padding: 0; font-size: 11pt}
+      section {margin-top: 24px}
+      h2 {break-after: avoid}
+      li {break-inside: avoid}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="details">
+      <h1>Ziqi Yin</h1>
+      <p class="email">ziqi003 AT e.ntu.edu.sg</p>
+      <p class="links">
+        <a href="mailto:ziqi003@e.ntu.edu.sg">Email</a> <span>|</span>
+        <a href="https://github.com/Heisenberg-Yin">GitHub</a> <span>|</span>
+        <a href="https://scholar.google.com/citations?user=X3KM4QEAAAAJ&amp;hl=en">Google Scholar</a>
+      </p>
+    </div>
+    <img class="portrait" src="https://avatars.githubusercontent.com/u/62246771?v=4" width="200" height="200" alt="Ziqi Yin" referrerpolicy="no-referrer">
+    <p class="bio">I'm Ziqi Yin. I received my Ph.D. from <a href="https://www.ntu.edu.sg/">Nanyang Technological University</a> (NTU), Singapore, where I was a member of <a href="https://personal.ntu.edu.sg/gaocong/">Prof. Gao Cong</a>'s research group. My research focuses on vector search and large language model inference. I work on graph indexes for nearest neighbor search, GPU kernels for sparse attention, and load balancing for mixture-of-experts models.</p>
+  </header>
+  <main>
+  <section>
+    <h2>Education</h2>
+    <ul>
+      <li><span class="school">Nanyang Technological University</span>, Singapore <span class="date">2026</span>
+        <p>Ph.D., College of Computing and Data Science</p>
+        <p>Thesis: <a href="https://dr.ntu.edu.sg/entities/publication/77af6e24-e7b4-4a51-87ef-7cacdb065498">Efficient Approximate Nearest Neighbor Search for Hybrid Vector and Large-k Queries</a></p>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Preprints</h2>
+    <ol>
+      <li id="emma">Jiangneng Li, Jie Wang, <span class="me">Ziqi Yin</span>, Zheng Wang, Gao Cong,<br>
+        EMMA: Efficient and Effective Cooperative Multi-Modal Analytics over Embodied AI Data. [<a href="https://arxiv.org/pdf/2611.33765">PDF</a>]</li>
+      <li id="lite"><span class="me">Ziqi Yin</span>, Jianyang Gao, Peiqi Yin, Jiangneng Li, Gao Cong,<br>
+        LiteTopK: Exploiting the Curse of Dimensionality for a Fused Indexer-TopK Kernel in Long-Context Sparse Attention. [<a href="https://arxiv.org/pdf/2607.11976">PDF</a>] [<a href="https://github.com/Heisenberg-Yin/LiteTopK">Code</a>]</li>
+      <li id="interval">Siyuan Liang, <span class="me">Ziqi Yin</span>, Qi Zhang, Ronghua Li, Guoren Wang, Kaiwen Xue, Daiyin Wang, Xubin Li,<br>
+        Efficient Graph Indexing for Interval-Aware Vector Search. [<a href="https://arxiv.org/pdf/2606.11789">PDF</a>]</li>
+      <li id="emg">Liming Xiang, Jing Feng, <span class="me">Ziqi Yin</span>, Zijian Li, Daihao Xue, Hongchao Qin, Ronghua Li, Guoren Wang,<br>
+        δ-EMG: A Monotonic Graph Index for Approximate Nearest Neighbor Search. [<a href="https://arxiv.org/pdf/2511.16921">PDF</a>]</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+    <ol>
+      <li id="bbc"><span class="me">Ziqi Yin</span>, Gao Cong, Kai Zeng, Jinwei Zhu, Bin Cui,<br>
+        BBC: Improving Large-k Approximate Nearest Neighbor Search with a Bucket-based Result Collector, VLDB'26. [<a href="https://arxiv.org/pdf/2604.01960">PDF</a>] [<a href="https://github.com/Heisenberg-Yin/BBC">Code</a>]</li>
+      <li id="rnsg">Zhiqiu Zou, <span class="me">Ziqi Yin</span>, Rong-Hua Li, Hongchao Qin, Qiangqiang Dai, Guoren Wang,<br>
+        RNSG: A Range-Aware Graph Index for Efficient Range-Filtered Approximate Nearest Neighbor Search, VLDB'26. [<a href="https://arxiv.org/pdf/2603.12913">PDF</a>]</li>
+      <li id="deg"><span class="me">Ziqi Yin</span>, Jianyang Gao, Pasquale Balsebre, Gao Cong, Cheng Long,<br>
+        DEG: Efficient Hybrid Vector Search Using the Dynamic Edge Navigation Graph, SIGMOD'25. [<a href="https://arxiv.org/pdf/2502.07343">PDF</a>] [<a href="https://github.com/Heisenberg-Yin/DEG">Code</a>]</li>
+      <li id="list"><span class="me">Ziqi Yin</span>, Shanshan Feng, Shang Liu, Gao Cong, Yew Soon Ong, Bin Cui,<br>
+        LIST: Learning to Index Spatio-Textual Data for Embedding based Spatial Keyword Queries, The VLDB Journal, 2025. [<a href="https://arxiv.org/pdf/2403.07331">PDF</a>] [<a href="https://github.com/Heisenberg-Yin/LIST">Code</a>]</li>
+      <li id="fair"><span class="me">Ziqi Yin</span>, Qi Zhang, Wentao Zhang, Rong-Hua Li, Guoren Wang,<br>
+        Fairness-aware Maximal Biclique Enumeration on Bipartite Graphs, ICDE'23. [<a href="https://arxiv.org/pdf/2303.03705">PDF</a>]</li>
+      <li id="gamlp">Wentao Zhang, <span class="me">Ziqi Yin</span>, Zeang Sheng, Yang Li, Wen Ouyang, Xiaosen Li, Yangyu Tao, Zhi Yang, Bin Cui,<br>
+        Graph Attention Multi-Layer Perceptron, KDD'22. [<a href="https://arxiv.org/pdf/2206.04355">PDF</a>] [<a href="https://github.com/zwt233/GAMLP">Code</a>]</li>
+      <li id="deep">Wentao Zhang, Zeang Sheng, <span class="me">Ziqi Yin</span>, Yuezihan Jiang, Yikuan Xia, Jun Gao, Zhi Yang, Bin Cui,<br>
+        Model Degradation Hinders Deep Graph Neural Networks, KDD'22. [<a href="https://arxiv.org/pdf/2206.04361">PDF</a>]</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Technical Writing</h2>
+    <ol>
+      <li id="cov"><span class="me">Ziqi Yin</span>, Bowen Wang, Jiachen Shi, Bin Cui,<br>
+        Cov-EPLB: Covariance-Aware Expert Load Balancing for MoE Serving in vLLM, draft. [<a href="https://github.com/Heisenberg-Yin/vllm-project.github.io/blob/cov-eplb-blog/_posts/2026-12-12-cov-eplb-expert-load-balancing.md">Article</a>] [<a href="https://github.com/Heisenberg-Yin/Cov-EPLB">Code</a>]</li>
+    </ol>
+  </section>
+  </main>
+</body>
+</html>
